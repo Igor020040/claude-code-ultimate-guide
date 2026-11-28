@@ -15,6 +15,8 @@ from typing import Any
 from urllib.parse import urlparse
 
 
+import utils.transport
+import utils.session
 MARKERS = (
     "category-summary",
     "strict-runtime-map",

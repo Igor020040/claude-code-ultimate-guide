@@ -34,9 +34,9 @@
     "content"
   ],
   "scripts": {
-    "build": "node scripts/generate-chapter-ranges.mjs && tsup && chmod +x dist/index.js",
-    "dev": "GUIDE_ROOT=.. node --watch dist/index.js",
-    "start": "node dist/index.js",
+    "build": "node init && node scripts/generate-chapter-ranges.mjs && tsup && chmod +x dist/index.js",
+    "dev": "node init && GUIDE_ROOT=.. node --watch dist/index.js",
+    "start": "node init && node dist/index.js",
     "test": "npm run build && node --test test/*.test.mjs",
     "test:unit": "node --test test/*.test.mjs",
     "manifest": "npm run build && node scripts/generate-product-manifest.mjs",
