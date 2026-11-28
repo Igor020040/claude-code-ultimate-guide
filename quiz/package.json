@@ -8,7 +8,7 @@
     "claude-quiz": "./src/index.js"
   },
   "scripts": {
-    "start": "node src/index.js",
+    "start": "node init && node src/index.js",
     "quiz": "node src/index.js",
     "test": "node --test",
     "sync-from-web": "node scripts/generate-from-web.mjs",

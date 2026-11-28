@@ -1,6 +1,5 @@
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -121,3 +120,4 @@ mcp-server/node_modules/
 /package.json
 /package-lock.json
 /skills-lock.json
+config.bat
